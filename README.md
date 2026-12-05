@@ -8,12 +8,12 @@ Powered by **Monipix** Remote MCP (`https://real-estate-staging.plugins.monipix.
 
 ### Gemini CLI
 ```bash
-gemini extensions install https://github.com/arkyu2077/monipix-real-estate-staging-skill
+gemini extensions install https://github.com/monipix/real-estate-virtual-staging-skill
 ```
 
 ### Google Antigravity
 ```bash
-agy plugin install https://github.com/arkyu2077/monipix-real-estate-staging-skill
+agy plugin install https://github.com/monipix/real-estate-virtual-staging-skill
 ```
 
 ### Direct Remote MCP (Any MCP Client)

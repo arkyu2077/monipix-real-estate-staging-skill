@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "monipix-real-estate-staging": {
+    "api": {
       "serverUrl": "https://real-estate-staging.plugins.monipix.com/mcp"
     }
   }
