@@ -1,0 +1,18 @@
+{
+  "name": "monipix-real-estate-staging",
+  "displayName": "Monipix Real Estate Staging",
+  "version": "1.0.0",
+  "description": "Virtually furnish, restyle, or declutter property photos with Monipix.",
+  "author": {
+    "name": "Monipix",
+    "url": "https://monipix.com"
+  },
+  "homepage": "https://monipix.com/",
+  "repository": "https://github.com/arkyu2077/monipix-real-estate-staging-skill",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Furnish this empty living room in a warm modern style",
+    "Restyle this bedroom for a real-estate listing",
+    "Declutter this property photo without changing the room"
+  ]
+}

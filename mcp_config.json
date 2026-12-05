@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "monipix-real-estate-staging": {
+      "serverUrl": "https://real-estate-staging.plugins.monipix.com/mcp"
+    }
+  }
+}
