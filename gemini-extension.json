@@ -1,6 +1,6 @@
 {
   "name": "monipix-real-estate-staging",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Virtually furnish, restyle, or declutter property photos with Monipix.",
   "contextFileName": "rules/GEMINI.md",
   "mcpServers": {
